@@ -1,0 +1,17 @@
+{
+  "name": "nexus-webmail",
+  "version": "1.0.0",
+  "description": "Webmail local fonctionnel - lit et envoie de vrais emails via IMAP/SMTP",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "imapflow": "^1.0.164",
+    "nodemailer": "^6.9.14",
+    "express-session": "^1.18.0",
+    "mailparser": "^3.7.1"
+  }
+}
